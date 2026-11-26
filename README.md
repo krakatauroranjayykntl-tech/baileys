@@ -1,4 +1,4 @@
-# <div align='center'>satxzy</div>
+# <div align='center'>XakaMods</div>
 
 <p align="center">
 
@@ -10,7 +10,7 @@
 [![GitHub](https://img.shields.io/badge/source-GitHub-black.svg)](https://github.com/pou-code/Baileys)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
-A WebSockets library for interacting with WhatsApp Web, maintained under the **satxzy** brand.
+A WebSockets library for interacting with WhatsApp Web, maintained under the **XakaMods** brand.
 This project is a fork built on top of [Baileys](https://github.com/WhiskeySockets/Baileys) by WhiskeySockets.
 
 </div>
@@ -26,7 +26,7 @@ Already have a bot built on the original `@whiskeysockets/baileys` and don't wan
 name points to this fork:
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:satxzy/baileys"
+  "@whiskeysockets/baileys": "github:krakatauroranjayykntl-tech/baileys"
 }
 ```
 With this alias, keep using `require('@whiskeysockets/baileys')` in your code as-is — npm will
@@ -34,7 +34,7 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install "@whiskeysockets/baileys": "github:satxzy/baileys"
+npm install "@whiskeysockets/baileys": "github:krakatauroranjayykntl-tech/baileys"
 ```
 
 ## Import
@@ -144,21 +144,21 @@ logged into the same account). It does not affect delivery to the recipient.
 ```javascript
 // Sent to the recipient, but NOT synced to your other devices
 await client.relayMessage(m.chat, {
-  conversation: "Hello from satxzy"
+  conversation: "Hello from XakaXzy"
 }, {
   noSelfSync: true
 });
 
 // Sent to the recipient AND synced to your other devices (default behavior)
 await client.relayMessage(m.chat, {
-  conversation: "Hello from satxzy"
+  conversation: "Hello from XakaXyz"
 }, {
   noSelfSync: false
 });
 
 // Also works through sendMessage
 await client.sendMessage(m.chat, {
-  text: "Hello from satxzy"
+  text: "Hello from xakaxzy"
 }, {
   noSelfSync: true
 });
@@ -420,7 +420,7 @@ The newsletter implementation is the one from WaBail (`lib/Socket/newsletter.js`
 
 # Credits
 
-satxzy is a fork of [Baileys](https://github.com/WhiskeySockets/Baileys), originally created by
+xakaxzy is a fork of [Baileys](https://github.com/WhiskeySockets/Baileys), originally created by
 [Adhiraj Singh](https://github.com/adiwajshing) and maintained by the WhiskeySockets community.
 All credit for the underlying protocol implementation goes to the original authors and contributors.
 See [LICENSE](LICENSE) for the full license text and copyright notices.
